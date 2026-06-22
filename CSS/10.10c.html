@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>yutub</title>
+  <style>
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: Roboto, Arial, sans-serif;
+      background-color: #ffffff;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+
+    .image-list {
+      max-width: 500px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 16px; 
+    }
+
+  
+    .image-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+   
+    .list-image {
+      flex-shrink: 0;
+      width: 168px;
+      height: 94px;
+      object-fit: cover; 
+      border-radius: 4px; 
+      background-color: #e0e0e0;
+    }
+
+   
+    .image-info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .image-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #0f0f0f;
+      line-height: 1.4;
+      margin-bottom: 4px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2; 
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .author-name {
+      font-size: 12px;
+      color: #606060;
+      margin-bottom: 2px;
+    }
+
+    .image-metadata {
+      font-size: 12px;
+      color: #606060;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="image-list">
+
+    
+    <div class="image-row">
+     
+      <img class="list-image" src="pahaji.png" alt="Thumbnail 1">
+      <div class="image-info">
+        <h3 class="image-title">How to compete against CS degrees (as a self-taught dev)</h3>
+        <p class="author-name">SuperSimpleDev</p>
+        <p class="image-metadata">1.5K views &bull; 4 months ago</p>
+      </div>
+    </div>
+
+    
+    <div class="image-row">
+   
+      <img class="list-image" src="roblok.png" alt="Thumbnail 2">
+      <div class="image-info">
+        <h3 class="image-title">Which programming language to learn first 2022 (with charts)</h3>
+        <p class="author-name">SuperSimpleDev</p>
+        <p class="image-metadata">5.7K views &bull; 11 months ago</p>
+      </div>
+    </div>
+
+    <div class="image-row">
+      
+      <img class="list-image" src="jemin.jpg" alt="Thumbnail 3">
+      <div class="image-info">
+        <h3 class="image-title">Frontend web development - a complete overview (2021)</h3>
+        <p class="author-name">SuperSimpleDev</p>
+        <p class="image-metadata">1K views &bull; 4 months ago</p>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
